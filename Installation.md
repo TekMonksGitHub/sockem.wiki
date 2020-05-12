@@ -7,7 +7,7 @@
 
 (2) Clone this repository to a folder, say <sockem>
 
-(3) Run using node <sockem>\lib\socks5.js
+(3) Run using this command -> `node <sockem>\lib\socks5.js`
 
 (4) You should see output similar to the following
 ```
