@@ -3,7 +3,9 @@
 
 A modern Socks5 proxy server. Designed for encrypted sessions and DNS re-routing. Comes with built-in firewall rules to block or allow IP ranges.
 
+<p align="center">
 <img src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/sockem.png" width="300" height="300" />
+</p>
 
 ## Can be used for
 
