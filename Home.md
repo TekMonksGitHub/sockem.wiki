@@ -1,5 +1,4 @@
 # Sock'em
-***
 
 A modern Socks5 proxy server. Designed for encrypted sessions and DNS re-routing. Comes with built-in firewall rules to block or allow IP ranges.
 
