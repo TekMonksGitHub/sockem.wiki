@@ -7,12 +7,18 @@
 
 (2) Clone this repository to a folder, say <sockem>
 
-(3) Run using node <sockem>\socks5.js
+(3) Run using node <sockem>\lib\socks5.js
 
 (4) You should see output similar to the following
 ```
-[SOCKS5] Starting 1 workers.
 [SOCKS5] Starting the SOCKS5 server...
 [SOCKS5] Initializing the logs.
 [SOCKS5] Server listening on :::1080
+```
+
+## Testing your installation
+
+Run Google Chrome using this command, or similar for your OS, and you should see Richard Stallman's page show up instead 😉  
+```
+"c:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --proxy-server="socks5://localhost:1080"  http://kakao/
 ```
