@@ -13,6 +13,7 @@ A modern Socks5 proxy server. Designed for encrypted sessions and DNS re-routing
 * High-speed remote access, unlike slow VPNs
 * User-land, don't need root or admin access to work
 * Don't require network modifications
+* Sock'em supports all Operating Systems - Windows, Linux, Mac, Chrome OS, and FreeBSD as well.
 
 And much much more.
 
