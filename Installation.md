@@ -5,9 +5,9 @@
 (2) Open a Terminal or cmd.exe on Windows, and type `node -v`. Ensure you see the something similar to the following, this ensures that Node.js is properly installed  
 `v12.16.2`
 
-(2) Clone this repository to a folder, say <sockem>
+(2) Clone this repository to a folder, say `[sockem]`
 
-(3) Run using this command -> `node <sockem>\lib\socks5.js`
+(3) Run using this command -> `node [sockem]\lib\socks5.js`
 
 (4) You should see output similar to the following
 ```
