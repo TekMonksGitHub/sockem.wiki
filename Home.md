@@ -7,7 +7,8 @@ A modern Socks5 proxy server. Designed for encrypted sessions and DNS re-routing
 
 ## Can be used for
 
-* VPN replacement when combined with TekMonks Teleworkr product. 
+* VPN replacement when combined with TekMonks [Teleworkr](http://teleworkr.com) product.
+* Supports AES-256 encryption - to secure any insecure application, without modifications.
 * DNS re-routing to block unwanted websites or IPs (blacklists).
 * Firewall blocking to allow only selected internal IPs to access the network or the Internet.
 
